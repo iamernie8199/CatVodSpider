@@ -2245,29 +2245,6 @@
       }
     },
     {
-      "key": "13AV",
-      "name": "13AV",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-      "style": {
-        "type": "rect",
-        "ratio": 1.5
-      },
-      "ext": {
-        "主页url": "https://13av.com/",
-        "过滤词": ".mp4",
-        "数组": "\"col-6 col-sm-4 col-lg-3\"&&\"col-6 col-sm-4 col-lg-3\"",
-        "图片": "data-src=\"&&\"",
-        "标题": "href=\"*\">&&</a>",
-        "副标题": "class=\"label\">&&</span>",
-        "链接": "href=\"&&\"",
-        "简介": "⚠️慢点撸，皮要掉了！！！",
-        "分类url": "https://13av.com/type/{cateId}/{catePg}.html;;z",
-        "分类": "角色剧情$5#直接开啪$6#主奴调教$7#"
-      }
-    },
-    {
       "key": "18j.tv",
       "name": "18j.tv",
       "type": 3,
