@@ -1003,17 +1003,6 @@
       "playerType": 2
     },
     {
-      "key": "py_stgay",
-      "name": "py_stgay",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/py_stgay.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
       "key": "911",
       "name": "911",
       "type": 3,
@@ -1023,23 +1012,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
-    },
-    {
-      "key": "幸资源站",
-      "name": "幸资源站",
-      "type": 1,
-      "api": "https://xzybb1.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 0,
-      "changeable": 1
-    },
-    {
-      "key": "avdb",
-      "name": "avdb(老張)｜GO",
-      "type": 4,
-      "api": "http://zhangqun1818.serv00.net/228_1.php",
-      "searchable": 0,
-      "changeable": 0
     },
     {
       "key": "大地X资源站",
