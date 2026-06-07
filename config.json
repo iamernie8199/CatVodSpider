@@ -1,6 +1,5 @@
 {
   "spider": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/pg.jar",
-  "logo": "https://cdn.pixabay.com/photo/2020/08/09/11/43/woman-5475306_1280.jpg",
   "lives": [
     {
       "name": "AV西方點播",
@@ -87,17 +86,6 @@
       "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyq.jar"
     },
     {
-      "key": "py_Miss",
-      "name": "MissAV(T4)",
-      "type": 4,
-      "api2": "https://py.doube.eu.org/spider?site=Miss",
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/missavtv.json",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    },
-    {
       "key": "csp_XYQHiker_missav.app2",
       "name": "MissAV.app",
       "type": 3,
@@ -138,21 +126,6 @@
       "type": 3,
       "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/lib/drpy2.min.js",
       "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/js/朱古力.js"
-    },
-    {
-      "key": "py_AiDou",
-      "name": "AiDou(T4)",
-      "type": 4,
-      "api2": "https://py.doube.eu.org/spider?site=AiDou",
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/aidou4t.json",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.5
-      }
     },
     {
       "key": "py_rou",
@@ -550,12 +523,6 @@
       "categories": []
     },
     {
-      "key": "佳丽",
-      "name": "佳丽",
-      "type": 0,
-      "api": "https://jializyzapi.com/api.php/provide/vod/at/xml/"
-    },
-    {
       "key": "恰逢有声小说(修复版)",
       "name": "恰逢有声小说(修复版)",
       "type": 3,
@@ -604,17 +571,6 @@
       "name": "51吸瓜.py",
       "type": 3,
       "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/51吸瓜.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "order_num": 0,
-      "ext": ""
-    },
-    {
-      "key": "uaa有声.py",
-      "name": "uaa有声.py",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/uaa有声.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
