@@ -665,15 +665,6 @@
       "filterable": 0
     },
     {
-      "key": "91资源站",
-      "name": "91资源站",
-      "type": 1,
-      "api": "https://91jpzyw.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "大奶子资源站",
       "name": "大奶子资源站",
       "type": 1,
