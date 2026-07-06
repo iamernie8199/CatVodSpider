@@ -167,14 +167,6 @@
       "filterable": 1
     },
     {
-      "key": "didizy.com",
-      "name": "滴滴",
-      "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1
-    },
-    {
       "key": "jingpinx.com",
       "name": "精品下",
       "type": 1,
@@ -416,28 +408,11 @@
       "filterable": 1
     },
     {
-      "key": "ddapi.com",
-      "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/",
-      "isLock": true,
-      "name": "滴滴1",
-      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
       "key": "ddapi2.com",
       "type": 1,
       "api": "https://api.ddapi.cc/api.php/provide/vod/at/json",
       "isLock": true,
-      "name": "滴滴2",
+      "name": "滴滴",
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
       "searchable": 1,
       "recordable": 0,
@@ -673,15 +648,6 @@
       "name": "最色资源",
       "type": 1,
       "api": "https://api.zuiseapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "滴滴资源网",
-      "name": "滴滴资源网",
-      "type": 1,
-      "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1121,17 +1087,6 @@
         "分类url": "http://gcmd.cc/index.php/vod/show/class/{class}/id/{cateId}/page/{catePg}.html",
         "直接播放": "1"
       }
-    },
-    {
-      "key": "Phb.py",
-      "name": "Phb.py",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/Phb.py",
-      "order_num": 5,
-      "ext": ""
     },
     {
       "key": "51吸瓜动态版.py",
