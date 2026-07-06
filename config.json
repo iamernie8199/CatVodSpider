@@ -183,14 +183,6 @@
       "filterable": 1
     },
     {
-      "key": "naixxzy.com",
-      "name": "奶香香",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1
-    },
-    {
       "key": "laosebizy.com",
       "name": "老色逼",
       "type": 1,
@@ -228,7 +220,7 @@
     },
     {
       "key": "91md.me",
-      "name": "成人07 麻豆",
+      "name": "麻豆",
       "type": 1,
       "api": "http://91md.me/api.php/provide/vod/",
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
@@ -448,14 +440,6 @@
       "api": "http://lbapiby.com/api.php/provide/vod/at/xml"
     },
     {
-      "key": "pwd_袜子",
-      "name": "袜子",
-      "type": 0,
-      "api": "https://www.msnii.com/api/xml.php",
-      "searchable": 0,
-      "quickSearch": 0
-    },
-    {
       "key": "色南国",
       "name": "色南国",
       "type": 1,
@@ -544,14 +528,6 @@
       "ext": ""
     },
     {
-      "key": "麻豆",
-      "name": "91麻豆",
-      "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 0
-    },
-    {
       "key": "杏吧资源站",
       "name": "杏吧资源站",
       "type": 1,
@@ -635,15 +611,6 @@
       "filterable": 0
     },
     {
-      "key": "CK伦理资源",
-      "name": "CK伦理资源",
-      "type": 1,
-      "api": "https://ckzy.me/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "最色资源",
       "name": "最色资源",
       "type": 1,
@@ -666,15 +633,6 @@
       "name": "辣椒资源",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/at/json/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "森林资源",
-      "name": "森林资源",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1313,22 +1271,6 @@
       }
     },
     {
-      "key": "松视开通1",
-      "name": "松视1",
-      "type": 0,
-      "api": "https://www.xrbsp.com/api/xml.php",
-      "searchable": 0,
-      "quickSearch": 0
-    },
-    {
-      "key": "松视开通2",
-      "name": "松视2",
-      "type": 0,
-      "api": "https://www.gdlsp.com/api/xml.php",
-      "searchable": 0,
-      "quickSearch": 0
-    },
-    {
       "key": "测试9",
       "name": "91仓库",
       "type": 3,
@@ -1568,15 +1510,6 @@
         "分类url": "https://javday.tv/category/{cateId}/page/{catePg}/",
         "分类": "新作上市$new-release#有碼$censored#國產AV$chinese-av#無碼流出$uncensored-leaked#糖心VLOG$txvlog#蘿莉社$luolisheus#HongKongDoll$hongkongdoll"
       }
-    },
-    {
-      "key": "XMVideo",
-      "name": "熊猫视频",
-      "type": 3,
-      "api": "csp_XMVideo",
-      "searchable": 1,
-      "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/182.jar"
     },
     {
       "key": "影片库",
