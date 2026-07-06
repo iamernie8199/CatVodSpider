@@ -4,3 +4,5 @@
 *.jks
 *ni.java
 /local.properties
+__pycache__/
+*.pyc
