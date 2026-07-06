@@ -1234,20 +1234,6 @@
       "ext": ""
     },
     {
-      "key": "py_MrJav",
-      "name": "MRJav",
-      "type": 4,
-      "api": "https://py.doube.eu.org/spider?site=MrJav",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.5
-      }
-    },
-    {
       "key": "18AV",
       "name": "18AV(翻）",
       "playUrl": "json:http://127.0.0.1:7891/parse/?thread=0&proxy=&url=",
@@ -1255,20 +1241,6 @@
       "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/pg.jar",
       "api": "csp_Eighteen",
       "searchable": 0
-    },
-    {
-      "key": "BadNews",
-      "name": "BadNews",
-      "type": 4,
-      "api": "https://py.doube.eu.org/spider?site=BadNews",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.5
-      }
     },
     {
       "key": "测试9",
@@ -1313,19 +1285,6 @@
         "分类标题": ">&&<",
         "分类ID": "/index.php/vod/type/id/&&.html",
         "简介": "description\" content=\"&&\""
-      }
-    },
-    {
-      "key": "领头羊",
-      "name": "领头羊",
-      "jar": "https://raw.githubusercontent.com/bobyang3/tvbox/own/jar/xyXBPQ.jar",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "分类url": "https://http://t4vebhhjvwbig4vgkgghh3rv85.lingtouyang1.top/index.php/vod/type/id/{cateId}/page/{catePg}.html"
       }
     },
     {
