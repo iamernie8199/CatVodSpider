@@ -1060,17 +1060,6 @@
       "ext": ""
     },
     {
-      "key": "黑料",
-      "name": "黑料",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/黑料.py",
-      "order_num": 5,
-      "ext": ""
-    },
-    {
       "key": "lsp传媒",
       "name": "lsp传媒",
       "type": 3,
