@@ -1023,17 +1023,6 @@
       "playerType": 2
     },
     {
-      "key": "撸先生.py",
-      "name": "撸先生.py",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/lav.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
       "key": "肉视频.py",
       "name": "肉视频.py",
       "type": 3,
@@ -1043,31 +1032,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
-    },
-    {
-      "key": "y_139fm多分类.py",
-      "name": "y_139fm多分类.py",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/y_139fm多分类.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
-      "key": "1024",
-      "name": "1024",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "分类url": "https://10240.club/list.php?id={cateId}&page=1;;z",
-        "分类": "主播直播$240442#91探花$480442#传媒出品$600442#自拍偷拍$350442#日本精品$380442#欧美精品$310442#精品推荐$210442#国产色情$230442#日韩无码$40362#中文字幕$210362#动漫精品$220362#极骚萝莉$230362#三级自慰$260362#强奸乱伦$270362#国产自拍$20362#欧美极品$30362#国产精品$50372#中文字幕$190372#动漫精品$210372#日韩精品$240372#自拍偷拍$280372#大秀视频$430372#日韩无码$20372#欧美精品$40372#中文字幕$210392#网红主播$220392#成人动漫$230392#欧美情色$240392#国模私拍$250392#韩国伦理$280392#国产情色$20392#日本无码$30392#国产专区$20253#日本有码$30253#日本无码$40253#欧美色情$50253#传媒作品$60253#探花直播$70253#网黄女神$80253#绿帽淫妻$90253"
-      }
     },
     {
       "key": "csp_XBPQ_JAV目錄大全",
@@ -1203,32 +1167,6 @@
       }
     },
     {
-      "key": "csp_XYQHiker_ggjav",
-      "name": "GGJAV.jar",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XYQ.jar",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/ggjav.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.6
-      }
-    },
-    {
-      "key": "lavAPP.py",
-      "name": "lavAPP.py",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/lavAPP.py",
-      "order_num": 5,
-      "ext": ""
-    },
-    {
       "key": "Phb.py",
       "name": "Phb.py",
       "type": 3,
@@ -1236,17 +1174,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/Phb.py",
-      "order_num": 5,
-      "ext": ""
-    },
-    {
-      "key": "DSYS",
-      "name": "DSYS.py",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/py/DSYS.py",
       "order_num": 5,
       "ext": ""
     },
@@ -1848,20 +1775,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/魔法少女.json"
-    },
-    {
-      "key": "奶妃",
-      "name": "奶妃",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-      "searchable": 1,
-      "style": {
-        "ratio": 1.43
-      },
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/奶妃.json"
     },
     {
       "key": "七色谷",
