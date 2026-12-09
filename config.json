@@ -39,8 +39,7 @@
       "style": {
         "type": "rect",
         "ratio": 1.77
-      },
-      "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/fm.jar"
+      }
     },
     {
       "key": "玩偶",
