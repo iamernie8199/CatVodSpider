@@ -2,11 +2,6 @@
   "spider": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/pg.jar",
   "lives": [
     {
-      "name": "AV西方點播",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/bobyang3/tvbox/own/livex.m3u"
-    },
-    {
       "name": "AV東方點播初秋语",
       "type": 0,
       "url": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/live/listx.m3u"
@@ -30,11 +25,6 @@
       "name": "秘密花園",
       "type": 0,
       "url": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/live/n38i5d.txt"
-    },
-    {
-      "name": "小武哥",
-      "type": 0,
-      "url": "https://qu.ax/PEHy.txt"
     }
   ],
   "wallpaper": "https://liu.chuqiuyu.workers.dev",
