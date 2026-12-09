@@ -86,15 +86,31 @@ class Spider(Spider):
 
     # ---------- 共用 ----------
 
+    # FongMi 內建 SingBox 本機代理（token.json 的 proxy，127.0.0.1:10172）。
+    # pg.jar 版走這個代理所以能過 jable.tv 的 Cloudflare，
+    # py 版直接連會被擋 403、變空列表。先試代理，失敗再試直連。
+    _PROXIES = {
+        'http': 'socks5://127.0.0.1:10172',
+        'https': 'socks5://127.0.0.1:10172',
+    }
+
     def _get(self, url):
         """回傳 (html, status)；失敗時 html 為 None。"""
-        try:
-            res = requests.get(url, headers=self.headers, verify=False, timeout=15)
-            if res.status_code != 200:
-                return None, res.status_code
-            return res.text, res.status_code
-        except requests.exceptions.RequestException:
-            return None, 0
+        for proxies in (self._PROXIES, None):
+            try:
+                res = requests.get(url, headers=self.headers, verify=False,
+                                   timeout=15, proxies=proxies)
+                if res.status_code == 200:
+                    return res.text, res.status_code
+                if proxies is None:
+                    return None, res.status_code
+                # 代理回非 200，改直連再試一次
+                continue
+            except requests.exceptions.RequestException:
+                if proxies is None:
+                    return None, 0
+                continue
+        return None, 0
 
     def _err(self, status):
         if status == 403:
