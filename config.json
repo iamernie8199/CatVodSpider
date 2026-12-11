@@ -1621,20 +1621,6 @@
    "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/PandaAV.json"
   },
   {
-   "key": "91速播",
-   "name": "91速播",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/91速播.json"
-  },
-  {
    "key": "CK资源采集",
    "name": "CK資源採集",
    "type": 1,
