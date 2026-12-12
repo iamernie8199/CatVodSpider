@@ -129,14 +129,6 @@
    "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyq.jar"
   },
   {
-   "key": "越南资源",
-   "name": "越南资源",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 0
-  },
-  {
    "key": "senlinzy.com",
    "name": "森林",
    "type": 1,
@@ -152,14 +144,6 @@
    "searchable": 1,
    "filterable": 1,
    "quickSearch": 1
-  },
-  {
-   "key": "avre.club",
-   "name": "黄瓜",
-   "type": 1,
-   "api": "https://www.avre06.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1
   },
   {
    "key": "laosebizy.com",
@@ -421,14 +405,6 @@
    "filterable": 1
   },
   {
-   "key": "色南国",
-   "name": "色南国",
-   "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "91麻豆②",
    "name": "91麻豆②",
    "type": 1,
@@ -561,15 +537,6 @@
    "filterable": 1
   },
   {
-   "key": "百万资源站",
-   "name": "百万资源站",
-   "type": 1,
-   "api": "https://api.bwzyz.com/api.php/provide/vod/at/json/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
    "key": "桃花资源",
    "name": "桃花资源",
    "type": 1,
@@ -577,24 +544,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "优优资源网",
-   "name": "优优资源网",
-   "type": 1,
-   "api": "https://www.yyzywcj.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
-  },
-  {
-   "key": "最色资源",
-   "name": "最色资源",
-   "type": 1,
-   "api": "https://api.zuiseapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0
   },
   {
    "key": "155资源",
@@ -682,14 +631,6 @@
    "name": "湿乐园",
    "type": 1,
    "api": "https://xxavs.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 0
-  },
-  {
-   "key": "丝袜资源",
-   "name": "丝袜资源",
-   "type": 1,
-   "api": "https://siwazyw.tv/api.php/provide/vod/at/json/",
    "searchable": 1,
    "quickSearch": 0
   },
@@ -905,64 +846,6 @@
    "quickSearch": 1,
    "filterable": 1,
    "playerType": 2
-  },
-  {
-   "key": "超AAAA精品",
-   "name": "超AAAA精品",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": {
-    "请求头": "User-Agent$MOBILE_UA",
-    "主页url": "https://gxxxx13.xyz/123",
-    "数组": "stui-vodlist__box&&</a",
-    "图片": "data-original=\"&&\"",
-    "标题": "title=\"&&\"",
-    "副标题": "right\">&&<",
-    "简介": "description\" content=\"&&在线",
-    "链接": "href=\"&&\"",
-    "跳转播放链接": "var player_*\"url\":\"&&\"",
-    "搜索模式": "1",
-    "搜索url": "/123/index.php/vod/search/page/{pg}/wd/{wd}.html",
-    "分类数组": "<a&&/a>",
-    "分类标题": ">&&<",
-    "分类ID": "index.php/vod/type/id/&&.html",
-    "分类url": "/123/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z"
-   }
-  },
-  {
-   "key": "淫岛专场",
-   "name": "淫岛专场",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": {
-    "请求头": "User-Agent$MOBILE_UA",
-    "编码": "UTF-8",
-    "主页url": "https://epy.sxbd2.yachts/cn/home/web/",
-    "数组": "默认--cat\"&&thumb||首页--最新发布&&thumb",
-    "标题": "默认--title=\"&&\"||首页--title=\"&&\"",
-    "图片": "默认--data-original=\"&&\"||首页--data-src=\"&&\"",
-    "链接": "默认--href=\"&&\"||首页--href=\"&&\"",
-    "简介": "description\" content=\"&&\"",
-    "搜索模式": "1",
-    "搜索url": "https://epy.sxbd2.yachts/s/{wd}/page/{pg}.html",
-    "搜索数组": "image-container&&</header>",
-    "搜索标题": "title=\"&&\"",
-    "搜索图片": "data-src=\"&&\"",
-    "搜索链接": "href=\"&&\"",
-    "分类url": "https://epy.sxbd2.yachts/vodtype/{cateId}-{catePg}.html;;z",
-    "分类二次截取": "hulian\">&&</div>",
-    "分类数组": "<a&&/a>",
-    "分类标题": ">&&<",
-    "分类ID": "/vodtype/&&.html"
-   }
   },
   {
    "key": "麻豆",
@@ -1321,21 +1204,6 @@
    "filterable": 1
   },
   {
-   "key": "影片库",
-   "name": "影片库",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "ext": {
-    "站名": "影片库lugiao.top",
-    "主页url": "https://you.lugiao12.top/",
-    "分类": "国产片商$42#麻豆传媒$43#兔子先生$44#蜜桃传媒$45#精东影业$46#天美传媒$47#星空无限$48#果冻传媒$49#葫芦影业$50#杏吧传媒$51#扣扣传媒$53#SA国际传媒$54#起点传媒$55#中文字幕$56#精品素人$57#高清无码$58#日本有码$59#怀旧AV$60#VR专区$61#AV解说$62#SWAG$63#国产精品$64#网曝门事件$77#国产探花$65#JVID$66#绿帽淫妻$67#国产乱伦$68#美女主播$69#明星淫梦$70#香港三级$71#性世界$73#欧美专区$83#TS人妖$84#日本乱伦$86#精品动漫$74",
-    "分类url": "https://you.lugiao12.top/27wt/index.php/vod/show/by/{by}/id/{cateId}/page/{catePg}.html"
-   },
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
    "key": "黑炮视频",
    "name": "黑炮视频",
    "type": 3,
@@ -1377,34 +1245,6 @@
    "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/18j.json"
   },
   {
-   "key": "83视频",
-   "name": "83视频",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/83视频.json"
-  },
-  {
-   "key": "魔法少女",
-   "name": "魔法少女",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/魔法少女.json"
-  },
-  {
    "key": "七色谷",
    "name": "七色谷",
    "type": 3,
@@ -1419,76 +1259,6 @@
    "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/七色谷.json"
   },
   {
-   "key": "桃花",
-   "name": "桃花",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/桃花.json"
-  },
-  {
-   "key": "淘精岁月",
-   "name": "淘精岁月",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/淘精岁月.json"
-  },
-  {
-   "key": "超级精品",
-   "name": "超级精品",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/超级精品.json"
-  },
-  {
-   "key": "公子别走",
-   "name": "公子别走",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/公子别走.json"
-  },
-  {
-   "key": "撸铁汉",
-   "name": "金陵撸铁汉",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/金陵撸铁汉.json"
-  },
-  {
    "key": "CK资源采集",
    "name": "CK資源採集",
    "type": 1,
@@ -1496,34 +1266,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
-  },
-  {
-   "key": "404",
-   "name": "404xsvc",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/404xav.json"
-  },
-  {
-   "key": "淫妻录",
-   "name": "淫妻录",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/淫妻录.json"
   },
   {
    "key": "花都影视",
