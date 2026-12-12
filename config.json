@@ -1240,21 +1240,6 @@
    }
   },
   {
-   "key": "JAVDAYTV",
-   "name": "JAVDAYTV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyq.jar",
-   "searchable": 1,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/javday.json",
-   "style": {
-    "type": "rect",
-    "ratio": 1.6
-   }
-  },
-  {
    "key": "csp_XYQHiker_18jtv🔞",
    "name": "18jtv",
    "type": 3,
@@ -1331,28 +1316,6 @@
     "链接": "href=\"&&\"",
     "分类url": "https://md55.cc/index.php/vod/type/id/{cateId}/page/{carePg}.html",
     "分类": "麻豆视频$1#中文字幕$2#日本无码$3#日本有码$4#童颜巨乳$5#校园萝莉$6#女优明星$7#角色扮演$8#制服诱惑$9#强奸乱伦$31#AI换脸$32#黑料泄密$33#主播直播$34#国产精品$35#探花视频$36#女同性恋$37#SM调教$38#人妻熟女$40"
-   },
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
-   "key": "JAVDAY",
-   "name": "JAVDAY",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "spider": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/XBPQ.jar",
-   "ext": {
-    "主页url": "https://javday.tv/",
-    "直接播放": "1",
-    "数组": "lazy loaded\"&&</a>",
-    "图片": "style=\"background-image: url(&&);\"",
-    "标题": "class=\"title\"&&</span>",
-    "副标题": "class=\"number\">&&</span>",
-    "简介": "title\"&&</span>",
-    "链接": "href=\"&&\"",
-    "分类url": "https://javday.tv/category/{cateId}/page/{catePg}/",
-    "分类": "新作上市$new-release#有碼$censored#國產AV$chinese-av#無碼流出$uncensored-leaked#糖心VLOG$txvlog#蘿莉社$luolisheus#HongKongDoll$hongkongdoll"
    },
    "searchable": 1,
    "filterable": 1
@@ -1524,20 +1487,6 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/金陵撸铁汉.json"
-  },
-  {
-   "key": "咪咪女孩",
-   "name": "咪咪女孩",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "jar": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/jar/xyqxbpq.jar",
-   "searchable": 1,
-   "style": {
-    "ratio": 1.43
-   },
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://raw.githubusercontent.com/iamernie8199/CatVodSpider/own/json/咪咪女孩.json"
   },
   {
    "key": "CK资源采集",
