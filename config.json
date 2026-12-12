@@ -465,13 +465,6 @@
    "order_num": 0
   },
   {
-   "key": "PTT",
-   "name": "PTT追剧",
-   "type": 3,
-   "api": "csp_PTT",
-   "searchable": 1
-  },
-  {
    "key": "吃瓜.py",
    "name": "吃瓜.py",
    "type": 3,
